@@ -23,17 +23,19 @@ public class PlayerController : MonoBehaviour
     {
         movement = Vector3.zero;
 
+        // Forward and backward
         if (Input.GetKey(KeyCode.W))
-            movement.z = 1f;
-
-        if (Input.GetKey(KeyCode.S))
-            movement.z = -1f;
-
-        if (Input.GetKey(KeyCode.A))
             movement.x = -1f;
 
-        if (Input.GetKey(KeyCode.D))
+        if (Input.GetKey(KeyCode.S))
             movement.x = 1f;
+
+        // Left and right
+        if (Input.GetKey(KeyCode.A))
+            movement.z = -1f;
+
+        if (Input.GetKey(KeyCode.D))
+            movement.z = 1f;
 
         movement.Normalize();
     }
